@@ -1,6 +1,6 @@
 -- Q7g
 -- name: Du Yifan
--- studenID: 21909467
+-- studentID: 21909467
 WITH eligible AS (
  SELECT b.BoatID FROM Boat b JOIN BoatType t ON t.TypeID=b.TypeID
  WHERE t.Classification='Sailboat' AND t.Size='Large' AND b.PurchaseDate<='2020-10-20'

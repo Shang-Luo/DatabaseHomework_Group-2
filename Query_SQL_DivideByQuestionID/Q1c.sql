@@ -1,6 +1,6 @@
 -- Q1c
 -- name: Du Yifan
--- studenID: 21909467
+-- studentID: 21909467
 SELECT r.ReservationID, r.CustomerID, r.RentStart AS "Rental Date", t.Classification, t.Size
 FROM Reservation r JOIN BoatType t ON t.TypeID=r.TypeID
 WHERE r.RentStart BETWEEN '2020-10-19' AND '2020-10-25' AND r.PaidAmount=0

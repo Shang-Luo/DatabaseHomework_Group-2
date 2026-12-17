@@ -1,5 +1,5 @@
 -- Q1f
 -- name: Gong Han
--- studenID: 21909478
+-- studentID: 21909478
 SELECT MaintenanceID,JobType,FaultDetails,FaultDate AS "Fault Date",StartDate,ActionTaken,ActionDate,Priority
 FROM Maintenance WHERE BoatID=1 ORDER BY ActionDate DESC,MaintenanceID DESC;

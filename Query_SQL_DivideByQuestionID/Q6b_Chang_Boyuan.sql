@@ -1,6 +1,6 @@
 -- Q6b
 -- name: Chang Boyuan
--- studenID: 21909456
+-- studentID: 21909456
 SELECT h.ReservationID,c.FirstName,c.LastName,c.Email,h.RentStart AS "Rental Date",
 b.ModelName,t.Classification,t.Size,h.HirePeriod
 FROM Hire h JOIN Customer c ON c.CustomerID=h.CustomerID JOIN Boat b ON b.BoatID=h.BoatID

@@ -1,6 +1,6 @@
 -- Q6b
 -- name: Gong Han
--- studenID: 21909478
+-- studentID: 21909478
 WITH LongHires AS (
     SELECT HireID, ReservationID, CustomerID, BoatID, RentStart, HirePeriod
     FROM Hire WHERE HirePeriod > 1

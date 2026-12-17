@@ -1,6 +1,6 @@
 -- Q7f
 -- name: Du Yifan
--- studenID: 21909467
+-- studentID: 21909467
 WITH target AS (SELECT TypeID FROM BoatType WHERE Classification='Motorboat' AND Size='Standard'),
 stock AS (SELECT COUNT(*) n FROM Boat b JOIN target t ON t.TypeID=b.TypeID
  WHERE b.PurchaseDate<='2020-10-20' AND (b.SaleDate IS NULL OR b.SaleDate>'2020-10-20')),
