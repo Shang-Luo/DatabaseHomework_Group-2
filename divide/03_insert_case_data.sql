@@ -140,109 +140,87 @@ INSERT INTO Boat (BoatID, TypeID, SupplierID, DealerID, ModelName, PurchaseDate,
 -- Appendix C p18 (authoritative where Appendix A conflicts)
 INSERT INTO Boat (BoatID, TypeID, SupplierID, DealerID, ModelName, PurchaseDate, PurchasePrice, LastServiceDate, SaleDate, SalePrice) VALUES (23, 2, 2, NULL, 'MasterSail', '2015-10-12', 3240, '2020-01-27', NULL, NULL);
 -- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5344, 1, 10, '2020-10-20', '2020-10-20', '2020-10-20', 1, 280, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5345, 2, 12, '2020-10-20', '2020-10-20', '2020-10-20', 1, 220, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5346, 4, 6, '2020-10-20', '2020-10-20', '2020-10-20', 1, 240, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5347, 9, 6, '2020-10-20', '2020-10-20', '2020-10-20', 1, 240, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5348, 6, 6, '2020-10-20', '2020-10-20', '2020-10-20', 1, 240, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5349, 7, 10, '2020-10-20', '2020-10-20', '2020-10-20', 1, 140, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5350, 2, 2, '2020-10-20', '2020-10-20', '2020-10-20', 1, 180, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5351, 2, 2, '2020-10-20', '2020-10-20', '2020-10-20', 1, 0, NULL);
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5352, 5, 12, '2020-10-20', '2020-10-20', '2020-10-20', 1, 110, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5353, 5, 12, '2020-10-20', '2020-10-20', '2020-10-20', 1, 110, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5354, 9, 7, '2020-10-20', '2020-10-20', '2020-10-21', 2, 400, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5355, 9, 7, '2020-10-20', '2020-10-20', '2020-10-21', 2, 400, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5356, 1, 7, '2020-10-20', '2020-10-20', '2020-10-20', 1, 200, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5357, 6, 7, '2020-10-20', '2020-10-20', '2020-10-20', 1, 200, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5358, 7, 11, '2020-10-20', '2020-10-20', '2020-10-20', 1, 120, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5359, 10, 3, '2020-10-20', '2020-10-20', '2020-10-20', 1, 0, NULL);
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5360, 4, 5, '2020-10-20', '2020-10-20', '2020-10-20', 1, 280, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5361, 8, 1, '2020-10-20', '2020-10-20', '2020-10-20', 1, 240, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5362, 3, 9, '2020-10-20', '2020-10-20', '2020-10-20', 1, 0, NULL);
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5363, 3, 9, '2020-10-20', '2020-10-20', '2020-10-20', 1, 0, NULL);
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5364, 8, 4, '2020-10-20', '2020-10-20', '2020-10-20', 1, 110, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5365, 3, 11, '2020-10-20', '2020-10-20', '2020-10-20', 1, 0, NULL);
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5366, 10, 11, '2020-10-20', '2020-10-20', '2020-10-20', 0.5, 80, '2020-10-20');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5341, 4, 6, '2019-10-20', '2019-10-20', '2019-10-20', 1, 0, NULL);
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5342, 1, 2, '2020-04-27', '2020-04-27', '2020-04-27', 1, 180, '2020-04-27');
--- Appendix C pp19-25; ReservationDate and DueBack constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (5343, 2, 6, '2019-12-09', '2019-12-09', '2019-12-09', 1, 240, '2019-12-09');
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5344, 1, 5344, 9, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 280, 280, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5344, 1, 10, 9, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 280, 280, '2020-10-20', 280, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5345, 2, 5345, 16, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 220, 220, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5345, 2, 12, 16, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 220, 220, '2020-10-20', 220, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5346, 4, 5346, 6, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5346, 4, 6, 6, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20', 240, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5347, 9, 5347, 7, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5347, 9, 6, 7, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20', 240, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5348, 6, 5348, 15, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5348, 6, 6, 15, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20', 240, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5349, 7, 5349, 9, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 140, 140, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5349, 7, 10, 9, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 140, 140, '2020-10-20', 140, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5350, 2, 5350, 9, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 180, 180, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5350, 2, 2, 9, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 180, 180, '2020-10-20', 180, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5351, 2, 5351, 11, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 180, 0, NULL);
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5351, 2, 2, 11, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 180, 0, NULL, 0, NULL);
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5352, 5, 5352, 16, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 110, 110, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5352, 5, 12, 16, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 110, 110, '2020-10-20', 110, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5353, 5, 5353, 17, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 110, 110, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5353, 5, 12, 17, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 110, 110, '2020-10-20', 110, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5354, 9, 5354, 14, '2020-10-20', '2020-10-20', '2020-10-21', NULL, 2, 400, 400, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5354, 9, 7, 14, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-21', NULL, 2, 400, 400, '2020-10-20', 400, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5355, 9, 5355, 13, '2020-10-20', '2020-10-20', '2020-10-21', NULL, 2, 400, 400, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5355, 9, 7, 13, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-21', NULL, 2, 400, 400, '2020-10-20', 400, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5356, 1, 5356, 8, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 200, 200, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5356, 1, 7, 8, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 200, 200, '2020-10-20', 200, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5357, 6, 5357, 1, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 200, 200, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5357, 6, 7, 1, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 200, 200, '2020-10-20', 200, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5358, 7, 5358, 10, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 120, 120, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5358, 7, 11, 10, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 120, 120, '2020-10-20', 120, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5359, 10, 3, NULL, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 160, 0, NULL, 0, NULL);
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5360, 4, 5360, 20, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 280, 280, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5360, 4, 5, 20, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 280, 280, '2020-10-20', 280, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5361, 8, 5361, 2, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5361, 8, 1, 2, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 240, 240, '2020-10-20', 240, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5362, 3, 9, NULL, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 100, 0, NULL, 0, NULL);
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5363, 3, 9, NULL, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 100, 0, NULL, 0, NULL);
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5364, 8, 5364, 4, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 110, 110, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5364, 8, 4, 4, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 110, 110, '2020-10-20', 110, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5365, 3, 11, NULL, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 120, 0, NULL, 0, NULL);
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5366, 10, 5366, 21, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 0.5, 80, 80, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5366, 10, 11, 21, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 0.5, 80, 80, '2020-10-20', 80, '2020-10-20');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5341, 4, 5341, 6, '2019-10-20', '2019-10-20', '2019-10-20', NULL, 1, 240, 0, NULL);
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5341, 4, 6, 6, '2019-10-20', '2019-10-20', '2019-10-20', '2019-10-20', NULL, 1, 240, 0, NULL, 0, NULL);
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5342, 1, 5342, 16, '2020-04-27', '2020-04-27', '2020-04-27', NULL, 1, 180, 180, '2020-04-27');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5342, 1, 2, 16, '2020-04-27', '2020-04-27', '2020-04-27', '2020-04-27', NULL, 1, 180, 180, '2020-04-27', 180, '2020-04-27');
+-- Appendix C pp19-25; ReservationDate and DueBack constructed
 -- Appendix C pp19-25; HireID=card number; ActualBack unknown NULL
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (5343, 2, 5343, 6, '2019-12-09', '2019-12-09', '2019-12-09', NULL, 1, 240, 240, '2019-12-09');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (5343, 2, 6, 6, '2019-12-09', '2019-12-09', '2019-12-09', '2019-12-09', NULL, 1, 240, 240, '2019-12-09', 240, '2019-12-09');
 -- Appendix B p15; CustomerID and AgreedPrice/PaymentDate constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (4734, 201, NULL, 1, '2019-05-02', '2019-05-02', '2019-05-02', '2019-05-02', 0.5, 180, 180, '2019-05-02');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (4734, 201, NULL, 1, NULL, '2019-05-02', '2019-05-02', '2019-05-02', '2019-05-02', 0.5, 180, 0, NULL, 180, '2019-05-02');
 -- Appendix B p15; CustomerID and AgreedPrice/PaymentDate constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (4745, 202, NULL, 1, '2019-05-03', '2019-05-03', '2019-05-03', '2019-05-03', 0.5, 170, 170, '2019-05-03');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (4745, 202, NULL, 1, NULL, '2019-05-03', '2019-05-03', '2019-05-03', '2019-05-03', 0.5, 170, 0, NULL, 170, '2019-05-03');
 -- Appendix B p15; CustomerID and AgreedPrice/PaymentDate constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (4812, 203, NULL, 1, '2019-05-04', '2019-05-04', '2019-05-05', '2019-05-06', 2, 240, 240, '2019-05-06');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (4812, 203, NULL, 1, NULL, '2019-05-04', '2019-05-04', '2019-05-05', '2019-05-06', 2, 240, 0, NULL, 240, '2019-05-06');
 -- Appendix B p15; CustomerID and AgreedPrice/PaymentDate constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (4875, 204, NULL, 1, '2019-05-06', '2019-05-06', '2019-05-06', '2019-05-06', 1, 240, 240, '2019-05-06');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (4875, 204, NULL, 1, NULL, '2019-05-06', '2019-05-06', '2019-05-06', '2019-05-06', 1, 240, 0, NULL, 240, '2019-05-06');
 -- Appendix A p15; StartDate constructed from known fault/action date
 INSERT INTO Maintenance (MaintenanceID, BoatID, JobType, FaultDetails, FaultDate, StartDate, ActionTaken, ActionDate, Priority) VALUES (1, 1, 'Repair', 'Chipped propeller', '2015-02-15', '2015-02-15', 'Replace Propeller', '2015-02-27', 2);
 -- Appendix A p15; StartDate constructed from known fault/action date

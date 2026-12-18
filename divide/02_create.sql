@@ -66,48 +66,55 @@ CREATE TABLE Enquiry (
     CHECK(FollowUpDate IS NULL OR (date(FollowUpDate) IS NOT NULL AND date(FollowUpDate)=FollowUpDate))
 );
 
-CREATE TABLE Reservation (
-    ReservationID INTEGER NOT NULL PRIMARY KEY,
+CREATE TABLE Booking (
+    BookingID INTEGER NOT NULL PRIMARY KEY,
     CustomerID INTEGER NOT NULL REFERENCES Customer(CustomerID),
-    TypeID INTEGER NOT NULL REFERENCES BoatType(TypeID),
-    ReservationDate TEXT NOT NULL,
-    RentStart TEXT NOT NULL,
-    DueBack TEXT NOT NULL,
-    HirePeriod NUMERIC NOT NULL CHECK(HirePeriod>=0.5 AND HirePeriod*2=CAST(HirePeriod*2 AS INTEGER)) ,
-    PaidAmount NUMERIC NOT NULL DEFAULT 0 CHECK(PaidAmount>=0),
-    PaidDate TEXT,
-    CHECK(DueBack>=RentStart),
-    CHECK(ReservationDate<=RentStart),
-    CHECK((PaidAmount=0 AND PaidDate IS NULL) OR (PaidAmount>0 AND PaidDate IS NOT NULL)),
-    CHECK(PaidDate IS NULL OR (date(PaidDate) IS NOT NULL AND date(PaidDate)=PaidDate)),
-    CHECK(ReservationDate IS NULL OR (date(ReservationDate) IS NOT NULL AND date(ReservationDate)=ReservationDate)),
-    CHECK(RentStart IS NULL OR (date(RentStart) IS NOT NULL AND date(RentStart)=RentStart)),
-    CHECK(DueBack IS NULL OR (date(DueBack) IS NOT NULL AND date(DueBack)=DueBack))
-);
-
-CREATE TABLE Hire (
-    HireID INTEGER NOT NULL PRIMARY KEY,
-    CustomerID INTEGER NOT NULL REFERENCES Customer(CustomerID),
-    ReservationID INTEGER UNIQUE REFERENCES Reservation(ReservationID),
-    BoatID INTEGER NOT NULL REFERENCES Boat(BoatID),
+    TypeID INTEGER REFERENCES BoatType(TypeID),
+    BoatID INTEGER REFERENCES Boat(BoatID),
+    ReservationDate TEXT,
     CreatedDate TEXT NOT NULL,
     RentStart TEXT NOT NULL,
     DueBack TEXT NOT NULL,
     ActualBack TEXT,
     HirePeriod NUMERIC NOT NULL CHECK(HirePeriod>=0.5 AND HirePeriod*2=CAST(HirePeriod*2 AS INTEGER)),
     AgreedPrice NUMERIC NOT NULL CHECK(AgreedPrice>=0),
-    AmountPaid NUMERIC NOT NULL DEFAULT 0 CHECK(AmountPaid>=0 AND AmountPaid<=AgreedPrice),
-    PaymentDate TEXT ,
+    PaidAmount NUMERIC NOT NULL DEFAULT 0 CHECK(PaidAmount>=0),
+    PaidDate TEXT,
+    AmountPaid NUMERIC NOT NULL DEFAULT 0 CHECK(AmountPaid>=PaidAmount AND AmountPaid<=AgreedPrice),
+    PaymentDate TEXT,
+    CHECK(TypeID IS NOT NULL OR BoatID IS NOT NULL),
+    CHECK((TypeID IS NULL)=(ReservationDate IS NULL)),
+    CHECK(TypeID IS NOT NULL OR PaidAmount=0),
+    CHECK(BoatID IS NOT NULL OR ActualBack IS NULL),
+    CHECK(BoatID IS NOT NULL OR AmountPaid=PaidAmount),
     CHECK(DueBack>=RentStart),
+    CHECK(ReservationDate IS NULL OR ReservationDate<=RentStart),
     CHECK(CreatedDate<=RentStart),
     CHECK(ActualBack IS NULL OR ActualBack>=RentStart),
+    CHECK((PaidAmount=0 AND PaidDate IS NULL) OR (PaidAmount>0 AND PaidDate IS NOT NULL)),
     CHECK((AmountPaid=0 AND PaymentDate IS NULL) OR (AmountPaid>0 AND PaymentDate IS NOT NULL)),
-    CHECK(CreatedDate IS NULL OR (date(CreatedDate) IS NOT NULL AND date(CreatedDate)=CreatedDate)),
-    CHECK(RentStart IS NULL OR (date(RentStart) IS NOT NULL AND date(RentStart)=RentStart)),
-    CHECK(DueBack IS NULL OR (date(DueBack) IS NOT NULL AND date(DueBack)=DueBack)),
+    CHECK(ReservationDate IS NULL OR (date(ReservationDate) IS NOT NULL AND date(ReservationDate)=ReservationDate)),
+    CHECK(date(CreatedDate) IS NOT NULL AND date(CreatedDate)=CreatedDate),
+    CHECK(date(RentStart) IS NOT NULL AND date(RentStart)=RentStart),
+    CHECK(date(DueBack) IS NOT NULL AND date(DueBack)=DueBack),
     CHECK(ActualBack IS NULL OR (date(ActualBack) IS NOT NULL AND date(ActualBack)=ActualBack)),
+    CHECK(PaidDate IS NULL OR (date(PaidDate) IS NOT NULL AND date(PaidDate)=PaidDate)),
     CHECK(PaymentDate IS NULL OR (date(PaymentDate) IS NOT NULL AND date(PaymentDate)=PaymentDate))
 );
+
+CREATE VIEW Reservation AS
+SELECT BookingID AS ReservationID, CustomerID, TypeID, ReservationDate,
+       RentStart, DueBack, HirePeriod, PaidAmount, PaidDate
+FROM Booking
+WHERE TypeID IS NOT NULL;
+
+CREATE VIEW Hire AS
+SELECT BookingID AS HireID, CustomerID,
+       CASE WHEN TypeID IS NOT NULL THEN BookingID END AS ReservationID,
+       BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod,
+       AgreedPrice, AmountPaid, PaymentDate
+FROM Booking
+WHERE BoatID IS NOT NULL;
 
 CREATE TABLE Maintenance (
     MaintenanceID INTEGER NOT NULL PRIMARY KEY,
@@ -206,13 +213,6 @@ BEGIN
     SELECT RAISE(ABORT, 'Original supplier cannot equal alternative');
 END;
 
-CREATE TRIGGER hire_customer_insert
-BEFORE INSERT ON Hire
-WHEN NEW.ReservationID IS NOT NULL AND NOT EXISTS(SELECT 1 FROM Reservation WHERE ReservationID=NEW.ReservationID AND CustomerID=NEW.CustomerID)
-BEGIN
-    SELECT RAISE(ABORT, 'Hire and reservation customer must agree');
-END;
-
 CREATE TRIGGER receipt_delivery_supplier_insert
 BEFORE INSERT ON PartReceipt
 WHEN NOT EXISTS(SELECT 1 FROM Delivery d JOIN PurchaseOrder p ON p.SupplierID=d.SupplierID WHERE d.DeliveryID=NEW.DeliveryID AND p.OrderNumber=NEW.OrderNumber)
@@ -281,13 +281,6 @@ BEFORE UPDATE ON Part
 WHEN EXISTS(SELECT 1 FROM PartAlternateSupplier WHERE PartID=NEW.PartID AND SupplierID=NEW.SupplierID)
 BEGIN
     SELECT RAISE(ABORT, 'Original supplier cannot equal alternative');
-END;
-
-CREATE TRIGGER hire_customer_update
-BEFORE UPDATE ON Hire
-WHEN NEW.ReservationID IS NOT NULL AND NOT EXISTS(SELECT 1 FROM Reservation WHERE ReservationID=NEW.ReservationID AND CustomerID=NEW.CustomerID)
-BEGIN
-    SELECT RAISE(ABORT, 'Hire and reservation customer must agree');
 END;
 
 CREATE TRIGGER receipt_delivery_supplier_update
@@ -360,9 +353,10 @@ BEGIN
     SELECT RAISE(ABORT, 'Order quantity below receipts');
 END;
 
-CREATE TRIGGER reservation_customer_update
-BEFORE UPDATE ON Reservation
-WHEN NEW.CustomerID<>OLD.CustomerID AND EXISTS(SELECT 1 FROM Hire WHERE ReservationID=OLD.ReservationID)
+CREATE TRIGGER booking_customer_update
+BEFORE UPDATE OF CustomerID ON Booking
+WHEN NEW.CustomerID<>OLD.CustomerID AND OLD.TypeID IS NOT NULL
+AND (OLD.BoatID IS NOT NULL OR NEW.BoatID IS NOT NULL)
 BEGIN
     SELECT RAISE(ABORT, 'Cannot change customer of converted reservation');
 END;

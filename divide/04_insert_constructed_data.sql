@@ -51,27 +51,22 @@ INSERT INTO Enquiry (EnquiryID, CustomerID, EnquiryDate, Channel, Details, Follo
 -- Constructed
 INSERT INTO Enquiry (EnquiryID, CustomerID, EnquiryDate, Channel, Details, FollowUpDate, FollowUpOutcome) VALUES (105, 105, '2020-10-01', 'Telephone', 'Request availability and current hire prices', '2020-10-02', 'Reservation requested');
 -- Constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (6001, 101, 7, '2020-10-01', '2020-10-22', '2020-10-22', 1, 0, NULL);
 -- Constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (6002, 102, 2, '2020-10-01', '2020-10-20', '2020-10-20', 1, 180, '2020-10-01');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (6001, 101, 7, 101, '2020-10-01', '2020-10-22', '2020-10-22', '2020-10-22', '2020-10-22', 1, 200, 0, NULL, 0, NULL);
 -- Constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (6003, 103, 4, '2020-10-01', '2020-10-20', '2020-10-20', 1, 0, NULL);
 -- Constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (6004, 104, 6, '2020-10-01', '2020-10-20', '2020-10-20', 1, 0, NULL);
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (6002, 102, 2, 102, '2020-10-01', '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', 1, 180, 180, '2020-10-01', 180, '2020-10-20');
 -- Constructed
-INSERT INTO Reservation (ReservationID, CustomerID, TypeID, ReservationDate, RentStart, DueBack, HirePeriod, PaidAmount, PaidDate) VALUES (6005, 105, 9, '2020-10-01', '2020-10-20', '2020-10-20', 1, 160, '2020-10-01');
 -- Constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (6001, 101, 6001, 101, '2020-10-22', '2020-10-22', '2020-10-22', '2020-10-22', 1, 200, 0, NULL);
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (6003, 103, 4, 103, '2020-10-01', '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', 1, 140, 0, NULL, 140, '2020-10-20');
 -- Constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (6002, 102, 6002, 102, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', 1, 180, 180, '2020-10-20');
 -- Constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (6003, 103, 6003, 103, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', 1, 140, 140, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (6004, 104, 6, 104, '2020-10-01', '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', 1, 240, 0, NULL, 240, '2020-10-20');
 -- Constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (6004, 104, 6004, 104, '2020-10-20', '2020-10-20', '2020-10-20', '2020-10-20', 1, 240, 240, '2020-10-20');
 -- Constructed
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (6005, 105, 6005, 105, '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 160, 160, '2020-10-20');
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (6005, 105, 9, 105, '2020-10-01', '2020-10-20', '2020-10-20', '2020-10-20', NULL, 1, 160, 160, '2020-10-01', 160, '2020-10-20');
 -- Constructed historical debt and overdue return
-INSERT INTO Hire (HireID, CustomerID, ReservationID, BoatID, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, AmountPaid, PaymentDate) VALUES (6100, 101, NULL, 5, '2019-01-01', '2019-01-01', '2019-01-01', NULL, 1, 140, 0, NULL);
+INSERT INTO Booking (BookingID, CustomerID, TypeID, BoatID, ReservationDate, CreatedDate, RentStart, DueBack, ActualBack, HirePeriod, AgreedPrice, PaidAmount, PaidDate, AmountPaid, PaymentDate) VALUES (6100, 101, NULL, 5, NULL, '2019-01-01', '2019-01-01', '2019-01-01', NULL, 1, 140, 0, NULL, 0, NULL);
 -- Constructed
 INSERT INTO Maintenance (MaintenanceID, BoatID, JobType, FaultDetails, FaultDate, StartDate, ActionTaken, ActionDate, Priority) VALUES (101, 101, 'Repair', 'Test pump leak', '2019-07-08', '2019-07-08', 'Replace pump', '2019-07-08', 2);
 -- Constructed
